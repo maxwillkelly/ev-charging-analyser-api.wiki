@@ -12,10 +12,26 @@ Nest has architecture that is heavily inspired by the front-end JavaScript frame
 To gain familiarity with Nest, I recommend reading some of the starting documentation [NestJS Docs](https://docs.nestjs.com/first-steps) and watching some tutorials.
 
 ## Smartcar
+[Smartcar](https://smartcar.com/) is the API we use to connect, control and get data from vehicles. We make use of the [Smartcar Node SDK](https://github.com/smartcar/node-sdk) to integrate with them. 
 
-## Prisma
+### Additional Typing
+The Node SDK doesn't contain TypeScript types so I have written an additional TypeScript Module file under /src/smartCar/smartCar.d.ts which is solely for typing the package. I might be tempted to release this as a separate package after I've concluded this project.
 
-## Cassandra
+## Databases
+In this project we use two different databases:
+* a [PostgresSQL](https://www.postgresql.org/) database for storing relational data such as users and vehicles
+* a [Cassandra](https://cassandra.apache.org/_/index.html) database for storing big data such as location data
+
+### PostgresSQL
+By default we use [PostgresSQL](https://www.postgresql.org/) as our main relational database however, we're not particularly coupled to this (more on that later). PostgresSQL is a fairly standard SQL database which can be easily hosted on a variety of platforms.
+
+#### Prisma
+[Prisma](https://www.prisma.io/) is a Node.js and TypeScript ORM (Object-relational mapping). Its job is to translate the database models, queries and mutations into raw SQL that our database which is [PostgresSQL](https://www.postgresql.org/) can understand. It might be my favourite tool in my entire project! Its excellent API and top quality documentation make birds sing and flowers blossom.
+
+There is a dedicated Prisma directory in the project under `/prisma`. Our Database schema is written in Prisma Schema Language under `/prisma/schema.prisma`. You use this file to edit the database model and then run `yarn prisma migrate dev` to run the migration and `yarn prisma generate` will generate a custom Prisma Client application to view the data. The service to access Prisma is already written under `/src/prisma/prisma.service` and shouldn't need to be modified. 
+
+### Cassandra
+[Cassandra](https://cassandra.apache.org/_/index.html) is a NoSQL distributed database. It uses CQL a SQL-like language to query and mutate data.
 
 ## Passport
 
