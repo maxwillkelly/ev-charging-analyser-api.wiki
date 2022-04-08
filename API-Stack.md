@@ -31,8 +31,10 @@ By default we use [PostgresSQL](https://www.postgresql.org/) as our main relatio
 There is a dedicated Prisma directory in the project under `/prisma`. Our Database schema is written in Prisma Schema Language under `/prisma/schema.prisma`. You use this file to edit the database model and then run `yarn prisma migrate dev` to run the migration and `yarn prisma generate` will generate a custom Prisma Client application to view the data. The service to access Prisma is already written under `/src/prisma/prisma.service` and shouldn't need to be modified. 
 
 ### Cassandra
-[Cassandra](https://cassandra.apache.org/_/index.html) is a NoSQL distributed database. It uses CQL a SQL-like language to query and mutate data.
+[Cassandra](https://cassandra.apache.org/_/index.html) is a NoSQL distributed database. It uses CQL a SQL-like language to query and mutate data. It allows you to easily integrate time-series data and perform highly optimised query operations. 
 
 ## Passport
+[Passport](https://www.passportjs.org/) is authentication middleware for Node.js. It allows us to handle login and registering users from a security perspective. It also can be extended with strategies for credential management with other methods such as Google.
 
 ## Swagger
+[Swagger](https://swagger.io/) is a set of tools for helping you build and test APIs. It provides a user interface that can be accessed at the root URL of the API e.g. `http://localhost:5000`. It allows you to easily document and test API routes and make sure they are performing correcly. 
