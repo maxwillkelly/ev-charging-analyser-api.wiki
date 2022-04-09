@@ -40,4 +40,4 @@ There is a dedicated Prisma directory in the project under `/prisma`. Our Databa
 [Swagger](https://swagger.io/) is a set of tools for helping you build and test APIs. It provides a user interface that can be accessed at the root URL of the API e.g. `http://localhost:5000`. It allows you to easily document and test API routes and make sure they are performing correctly. 
 
 ## Docker
-[Docker](https://www.docker.com/)
+[Docker](https://www.docker.com/) is a development tool that takes away configuration tasks that occur on different machines. It does this by setting up containers (similar to Virtual Machines) for infrastructure in an application. `docker-compose.yml` `docker-compose-override.yml` `Dockerfile`
