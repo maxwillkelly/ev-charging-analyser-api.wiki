@@ -18,14 +18,11 @@ This sets the environment of the API. This modifies the behaviour of Cassandra s
 This is the key used for the JSON Web Token, set it to anything secure.
 
 ## Smartcar
+These values are credentials for Smartcar. After signing up for [Smartcar](https://smartcar.com/) and creating an application, you can find these values on the credentials page of the Smartcar Dashboard.
+
 ### SMARTCAR_CLIENT_ID : <code>string</code> _UUID_
-This is the Smartcar Client ID for OAuth. After signing up for [Smartcar](https://smartcar.com/), this can be found on the credentials page of the Smartcar Dashboard.
-
 ### SMARTCAR_CLIENT_SECRET : <code>string</code> _UUID_
-This is the Smartcar Client Secret for OAuth. After signing up for [Smartcar](https://smartcar.com/), this can be found on the credentials page of the Smartcar Dashboard.
-
 ### SMARTCAR_MANAGEMENT_API_TOKEN : <code>string</code> _UUID_
-This is the Smartcar Management API Token. After signing up for [Smartcar](https://smartcar.com/), this can be found on the credentials page of the Smartcar Dashboard.
 
 ### SMARTCAR_TEST_MODE : <code>boolean</code>
 This determines if Smartcar is run in test mode. In test mode, you don't connect to real vehicles and all data is faked from the API and you are not charged for API calls.
