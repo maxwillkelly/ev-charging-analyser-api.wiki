@@ -61,4 +61,7 @@ This is perhaps the most complicated configuration item: This is the Connection 
 ```
 postgresql://{user is here}:{password in here}@{hostname in here}:{port in here}/{database name in here}
 ```
+
+If you're using the Docker database you'll need to set a different hostname to run Prisma migrations compared to the one used in the Docker container's environment. You can take advantage of this by copying your development config to `.env`.
+
 You can find more information about it here: [Prisma Connection URLs](https://www.prisma.io/docs/reference/database-reference/connection-urls)
