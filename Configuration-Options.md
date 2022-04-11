@@ -1,6 +1,6 @@
 ## Server
 ### PORT : <code>number</code>
-The port the API runs on
+The port the API runs on. 
 
 ### HEROKU_APP_NAME : <code>string</code>
 The application name on Heroku to which the API is deployed to. This variable should be placed in CircleCI's environment variables section or the tool which deploys it to Heroku. 
@@ -29,7 +29,7 @@ This determines if Smartcar is run in test mode. In test mode, you don't connect
 
 ## Cassandra
 ### CASSANDRA_CONTACT_POINT : <code>string</code>
-This the URL to access the Cassandra Database.
+This is the hostname used to access the Cassandra Database. In Docker, this is set to `cassandra` because in Docker you can connect to hostnames via the names of their containers.
 
 ### CASSANDRA_LOCAL_DATA_CENTER : <code>string</code>
 This is the Cassandra Local Data Centre. This is `datacenter1` in the Docker container.
