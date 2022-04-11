@@ -1,9 +1,8 @@
 ## Introduction
-Configuration is very important when it comes to testing and deploying the API. This wiki will document how the configuration is used and how it is best setup and modified.
+Configuration is very important when it comes to testing and deploying the API. This wiki will document how the configuration is used and how it is best set up and modified.
 
 ## Configuration files
-`/config` 
-`.env`
+Configuration is stored in `.env` files, there is one for each environment `/config`. There is also an additional file at the root of the project `.env`, this is used to run the project natively and for Prisma migrations. 
 
 ## Environments
 * **Development**: This is used to develop on your local machine, Smartcar is set to test mode so it connects to fake vehicles
@@ -11,12 +10,13 @@ Configuration is very important when it comes to testing and deploying the API. 
 * **Production**: Deployed environment for general users
 
 ## Configuration Checking
-All variables in the configuration that are used directly by the API are checked on launch. The file  `/src/app.module.ts`
+All variables in the configuration that are used directly by the API are checked on launch. The file `/src/app.module.ts` contains this schema which can be edited using [joi](https://joi.dev/).
 
 ## Docker Configuration
+Docker will read the `/config/development.env` and import its configuration from there. Changing variables for the Cassandra and Postgres containers may require you to edit the `docker-compose.override.yml` file.
 
 ## Options
-The full list of configuration options is available here: [Configuration Options](https://github.com/maxwillkelly/ev-charging-analyser-api/wiki/Configuration-Options)
+The full list of configuration options is available here: [Configuration Options](https://github.com/maxwillkelly/ev-charging-analyser-api/wiki/Configuration-Options).
 
 
 
