@@ -2,15 +2,6 @@
 ### PORT : <code>number</code>
 The port the API runs on. 
 
-### HEROKU_APP_NAME : <code>string</code>
-The application name on Heroku to which the API is deployed to. This variable should be placed in CircleCI's environment variables section or the tool which deploys it to Heroku. 
-<br><br>
-_Not required in the development environment or checked on launch_
-
-### HEROKU_API_KEY : <code>string</code> _UUID_
-A Heroku API Key is used for deployment. This variable should be placed in CircleCI's environment variables section or the tool which deploys it to Heroku. <br><br>
-_Not required in the development environment or checked on launch_
-
 ### API_ENV : <code>'development' || 'staging' || 'production'</code>
 This sets the environment of the API. This modifies the behaviour of the Cassandra service: In all environments except development (which is intended to use a Docker container for Cassandra), the certificate `/certificates/sf-class2-root.crt` is used to authenticate with Amazon Keyspaces. 
 
@@ -65,3 +56,13 @@ postgresql://{user is here}:{password in here}@{hostname in here}:{port in here}
 If you're using the Docker database you'll need to set a different hostname to run Prisma migrations compared to the one used in the Docker container's environment. You can take advantage of this by copying your development config to `.env`.
 
 You can find more information about it here: [Prisma Connection URLs](https://www.prisma.io/docs/reference/database-reference/connection-urls)
+
+## Heroku
+### HEROKU_APP_NAME : <code>string</code>
+The application name on Heroku to which the API is deployed to. This variable should be placed in CircleCI's environment variables section or the tool which deploys it to Heroku. 
+<br><br>
+_Not required in the development environment or checked on launch_
+
+### HEROKU_API_KEY : <code>string</code> _UUID_
+A Heroku API Key is used for deployment. This variable should be placed in CircleCI's environment variables section or the tool which deploys it to Heroku. <br><br>
+_Not required in the development environment or checked on launch_
