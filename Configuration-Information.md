@@ -10,7 +10,7 @@ Configuration is stored in `.env` files, I added one for each environment under 
 * **Production**: Deployed environment for general users
 
 ## Configuration Checking
-Almost all variables in the configuration that are used directly by the API are checked on launch. The file `/src/app.module.ts` contains this schema which can be edited using [joi](https://joi.dev/).
+All variables in the configuration that are used directly by the API are checked on launch. The file `/src/app.module.ts` contains this schema which can be edited using [joi](https://joi.dev/).
 
 ## Docker Configuration
 Docker will read the `/config/development.env` and import its configuration from there. Changing variables for the Cassandra and Postgres containers may require you to edit the `docker-compose.override.yml` file. `docker-compose.yml` is written so Docker images could be used in a deployment.
